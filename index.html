@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>slider</title>
+</head>
+<body>
+  
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <a href="#"><h2>K-MOVIES</h2></a>
+      </div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#new">New</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#contact" onclick="openForm()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Slider Section -->
+  <section id="slider">
+    <div class="slider-container">
+      <div class="slide active">
+        <img src="home1.jpg" alt="Venom">
+        <div class="home-text">
+          <span>Marvel Universe</span>
+          <h1>Venom</h1>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="home2.jpg" alt="Iron Man">
+        <div class="home-text">
+          <span>Marvel Universe</span>
+          <h1>Iron Man</h1>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="home3.jpg" alt="Spider-Man">
+        <div class="home-text">
+          <span>Marvel Universe</span>
+          <h1>Spider-Man</h1>
+        </div>
+      </div>
+      <button class="prev" onclick="prevSlide()">&#10094;</button>
+      <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+<!-- Sign Up Popup -->
+<div id="signup-popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closeForm('signup-popup')">&times;</span>
+    <h2>Sign Up</h2>
+    <form id="signup-form">
+      <div class="form-control">
+        <label for="signup-name">Name</label>
+        <input type="text" id="signup-name" placeholder="Your name">
+        <small>Error message</small>
+      </div>
+      <div class="form-control">
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" placeholder="Your email">
+        <small>Error message</small>
+      </div>
+      <div class="form-control">
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" placeholder="Password">
+        <small>Error message</small>
+      </div>
+      <div class="form-control">
+        <label for="signup-password2">Confirm Password</label>
+        <input type="password" id="signup-password2" placeholder="Confirm Password">
+        <small>Error message</small>
+      </div>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p style="margin-top:10px;">Already have an account? <a href="#" onclick="switchToLogin()">Login</a></p>
+  </div>
+</div>
+
+<!-- Login Popup -->
+<div id="login-popup" class="popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closeForm('login-popup')">&times;</span>
+    <h2>Login</h2>
+    <form id="login-form">
+      <div class="form-control">
+        <label for="login-name">Name</label>
+        <input type="text" id="login-name" placeholder="Your name">
+        <small>Error message</small>
+      </div>
+      <div class="form-control">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Password">
+        <small>Error message</small>
+      </div>
+      <button type="submit">Login</button>
+    </form>
+    <p style="margin-top:10px;">Don't have an account? <a href="#" onclick="switchToSignup()">Sign Up</a></p>
+  </div>
+</div>
+
+
+  
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
